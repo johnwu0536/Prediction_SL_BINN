@@ -1,0 +1,8 @@
+[project]
+name = "binn-hier-pnet"
+version = "1.0.0"
+description = "Hierarchical P-NET/BINN with masked layers and per-layer heads; builds from Reactome/GO"
+requires-python = ">=3.9"
+dependencies = ["numpy","pandas","scipy","scikit-learn","torch","tqdm","networkx","obonet"]
+[project.scripts]
+pnet-sl = "src.hier_binn_cli:main"
